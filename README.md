@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=170&section=header&text=Wilian%20Steckling&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Desenvolvedor%20Full%20Stack%20%E2%80%A2%20Web%20%26%20Mobile&descSize=17&descAlignY=60" alt="Wilian Steckling – Desenvolvedor Full Stack" width="100%" />
-
 <a href="https://github.com/WilianSteckling">
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3200&pause=900&color=2C9AB7&center=true&vCenter=true&width=560&lines=TypeScript+%E2%80%A2+React+%E2%80%A2+Next.js+%E2%80%A2+Node.js;PostgreSQL+%2B+Supabase%2C+seguran%C3%A7a+desde+o+in%C3%ADcio;Do+escopo+ao+deploy%2C+com+testes+de+ponta+a+ponta" alt="TypeScript, React, Next.js, Node.js, PostgreSQL e Supabase" />
 </a>
