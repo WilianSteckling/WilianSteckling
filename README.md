@@ -34,7 +34,7 @@ Gosto de software que funciona bem em produção: controle de acesso no próprio
       <p><sub>RLS em todas as tabelas · mais de 200 testes E2E · beta aberto</sub></p>
     </td>
     <td width="50%" valign="top">
-      <h3>SentiQ</h3>
+      <h3><a href="https://sentiq.com.br">SentiQ</a></h3>
       <p>Plataforma de saúde mental corporativa (NR-1) com painéis para RH, colaborador e psicólogo: check-ins de humor, indicadores de bem-estar e risco, e planos de ação gerados com IA.</p>
       <p><sub><b>Next.js · React · TypeScript · Supabase · Tailwind · API Gemini · Playwright</b></sub></p>
     </td>
